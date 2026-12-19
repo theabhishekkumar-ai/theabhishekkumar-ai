@@ -32,4 +32,29 @@ I'm passionate about technology, programming, and building intelligent solutions
 
 ---
 
+
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,html,css" />
+</p>
+
+## 📚 Currently Learning
+
+- Machine Learning
+- Data Science
+- Artificial Intelligence
+- Advanced Python
+
+## 🎯 Career Interests
+
+- AI & Machine Learning
+- Data Science
+- Software Development
+
+
+
 ⭐ Thanks for visiting my profile!
