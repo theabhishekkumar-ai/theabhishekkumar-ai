@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**theabhishekkumar-ai/theabhishekkumar-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Abhishek Kumar 👋
 
-Here are some ideas to get you started:
+### Computer Science Engineering Graduate | Aspiring AI/ML Engineer 🤖
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology, programming, and building intelligent solutions.
+
+- 🎓 Computer Science Engineering Graduate
+- 💻 Interested in Artificial Intelligence & Machine Learning
+- 🐍 Learning and building with Python
+- 📊 Exploring SQL and Data Science
+- 🚀 Working on real-world projects
+- 📚 Always learning and improving my skills
+
+### 🛠️ Technical Skills
+
+- **Languages:** Python, SQL
+- **AI/ML:** Machine Learning (Learning)
+- **Tools:** VS Code, Git, GitHub
+- **Web:** HTML, CSS (Learning)
+
+### 🎯 Current Goals
+
+- Strengthen Python and Machine Learning concepts
+- Build practical AI/ML projects
+- Improve problem-solving skills
+- Contribute to meaningful projects
+
+### 📫 Connect With Me
+
+- GitHub: [@theabhishekkumar-ai](https://github.com/theabhishekkumar-ai)
+
+---
+
+⭐ Thanks for visiting my profile!
